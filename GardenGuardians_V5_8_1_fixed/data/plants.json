@@ -1,0 +1,542 @@
+{
+  "sun_plus": {
+    "name": "Solar Crown",
+    "cost": 100,
+    "hp": 190,
+    "cooldown": 5,
+    "type": "producer",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 4,
+    "sun_amount": 38,
+    "color": [
+      255,
+      215,
+      75
+    ],
+    "rarity": "Rare",
+    "ability": "Produces a large burst of Sun."
+  },
+  "pea_plus": {
+    "name": "Gatling Vine",
+    "cost": 225,
+    "hp": 240,
+    "cooldown": 10,
+    "type": "shooter",
+    "damage": 31,
+    "rate": 0.22,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      65,
+      205,
+      90
+    ],
+    "rarity": "Epic",
+    "ability": "Rapid-fire seed volleys."
+  },
+  "ice_plus": {
+    "name": "Glacier Bloom",
+    "cost": 175,
+    "hp": 205,
+    "cooldown": 9,
+    "type": "frost",
+    "damage": 52,
+    "rate": 1.2,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      85,
+      215,
+      245
+    ],
+    "rarity": "Rare",
+    "ability": "Shots slow enemies."
+  },
+  "wall_plus": {
+    "name": "Ironwood",
+    "cost": 125,
+    "hp": 1350,
+    "cooldown": 12,
+    "type": "wall",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      145,
+      112,
+      75
+    ],
+    "rarity": "Common",
+    "ability": "A huge defensive barrier."
+  },
+  "fire_plus": {
+    "name": "Solar Mine",
+    "cost": 175,
+    "hp": 170,
+    "cooldown": 16,
+    "type": "bomb",
+    "damage": 380,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      255,
+      105,
+      35
+    ],
+    "rarity": "Rare",
+    "ability": "Explodes for area damage."
+  },
+  "heal_plus": {
+    "name": "Grand Moss",
+    "cost": 175,
+    "hp": 220,
+    "cooldown": 13,
+    "type": "healer",
+    "damage": 0,
+    "rate": 2.5,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      75,
+      195,
+      130
+    ],
+    "rarity": "Rare",
+    "ability": "Repairs nearby plants."
+  },
+  "thorn_plus": {
+    "name": "Thornstorm",
+    "cost": 200,
+    "hp": 240,
+    "cooldown": 11,
+    "type": "double",
+    "damage": 48,
+    "rate": 0.7,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      185,
+      90,
+      220
+    ],
+    "rarity": "Epic",
+    "ability": "Launches twin thorn shots."
+  },
+  "trap_plus": {
+    "name": "Vine Snare",
+    "cost": 125,
+    "hp": 350,
+    "cooldown": 11,
+    "type": "trap",
+    "damage": 115,
+    "rate": 0.65,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      65,
+      165,
+      75
+    ],
+    "rarity": "Common",
+    "ability": "Damages enemies crossing it."
+  },
+  "sun_mini": {
+    "name": "Sun Sprout",
+    "cost": 50,
+    "hp": 130,
+    "cooldown": 3,
+    "type": "producer",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 6,
+    "sun_amount": 18,
+    "color": [
+      255,
+      200,
+      50
+    ],
+    "rarity": "Common",
+    "ability": "Cheap Sun generator."
+  },
+  "pea_heavy": {
+    "name": "Oak Blaster",
+    "cost": 150,
+    "hp": 300,
+    "cooldown": 7,
+    "type": "shooter",
+    "damage": 85,
+    "rate": 1.55,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      80,
+      150,
+      65
+    ],
+    "rarity": "Rare",
+    "ability": "Heavy seed projectile."
+  },
+  "ice_wall": {
+    "name": "Frost Wall",
+    "cost": 100,
+    "hp": 700,
+    "cooldown": 9,
+    "type": "wall",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      90,
+      165,
+      190
+    ],
+    "rarity": "Common",
+    "ability": "Blocks and chills nearby enemies."
+  },
+  "bomb_mini": {
+    "name": "Pop Pod",
+    "cost": 75,
+    "hp": 120,
+    "cooldown": 9,
+    "type": "bomb",
+    "damage": 170,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      245,
+      120,
+      55
+    ],
+    "rarity": "Common",
+    "ability": "Small but fast explosive."
+  },
+  "double_slow": {
+    "name": "Twin Ice",
+    "cost": 190,
+    "hp": 230,
+    "cooldown": 10,
+    "type": "double",
+    "damage": 27,
+    "rate": 0.8,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      105,
+      180,
+      230
+    ],
+    "rarity": "Rare",
+    "ability": "Two chilling shots."
+  },
+  "mega_bomb": {
+    "name": "Meteor Bloom",
+    "cost": 300,
+    "hp": 160,
+    "cooldown": 22,
+    "type": "bomb",
+    "damage": 700,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      220,
+      65,
+      55
+    ],
+    "rarity": "Legendary",
+    "ability": "Massive meteor strike."
+  },
+  "healer_fast": {
+    "name": "Spring Fern",
+    "cost": 150,
+    "hp": 190,
+    "cooldown": 9,
+    "type": "healer",
+    "damage": 0,
+    "rate": 1.8,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      70,
+      220,
+      145
+    ],
+    "rarity": "Rare",
+    "ability": "Fast healing pulses."
+  },
+  "thorn_tank": {
+    "name": "Bramble Guard",
+    "cost": 90,
+    "hp": 550,
+    "cooldown": 8,
+    "type": "trap",
+    "damage": 95,
+    "rate": 0.5,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      45,
+      125,
+      55
+    ],
+    "rarity": "Common",
+    "ability": "Spiky defensive trap."
+  },
+  "laser": {
+    "name": "Sun Laser",
+    "cost": 250,
+    "hp": 210,
+    "cooldown": 13,
+    "type": "shooter",
+    "damage": 150,
+    "rate": 2.2,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      250,
+      190,
+      55
+    ],
+    "rarity": "Epic",
+    "ability": "Piercing solar beam."
+  },
+  "triple": {
+    "name": "Triple Thorn",
+    "cost": 250,
+    "hp": 250,
+    "cooldown": 14,
+    "type": "double",
+    "damage": 40,
+    "rate": 0.75,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      155,
+      80,
+      200
+    ],
+    "rarity": "Epic",
+    "ability": "Three-way thorn volley."
+  },
+  "mint": {
+    "name": "Mint Medic",
+    "cost": 110,
+    "hp": 175,
+    "cooldown": 8,
+    "type": "healer",
+    "damage": 0,
+    "rate": 2.2,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      80,
+      205,
+      175
+    ],
+    "rarity": "Common",
+    "ability": "Rapid small heals."
+  },
+  "crystal": {
+    "name": "Crystal Cactus",
+    "cost": 140,
+    "hp": 260,
+    "cooldown": 7,
+    "type": "shooter",
+    "damage": 62,
+    "rate": 1.15,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      100,
+      220,
+      185
+    ],
+    "rarity": "Rare",
+    "ability": "Crystal projectile."
+  },
+  "golden": {
+    "name": "Golden Sunflower",
+    "cost": 225,
+    "hp": 250,
+    "cooldown": 12,
+    "type": "producer",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 3.2,
+    "sun_amount": 75,
+    "color": [
+      255,
+      190,
+      45
+    ],
+    "rarity": "Epic",
+    "ability": "Generates huge Sun drops."
+  },
+  "ember_wall": {
+    "name": "Ember Bark",
+    "cost": 135,
+    "hp": 800,
+    "cooldown": 11,
+    "type": "wall",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      180,
+      90,
+      50
+    ],
+    "rarity": "Common",
+    "ability": "Burning barricade."
+  },
+  "storm": {
+    "name": "Storm Petal",
+    "cost": 275,
+    "hp": 210,
+    "cooldown": 14,
+    "type": "shooter",
+    "damage": 115,
+    "rate": 1.1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      90,
+      150,
+      255
+    ],
+    "rarity": "Epic",
+    "ability": "Lightning chains between enemies."
+  },
+  "poison": {
+    "name": "Venom Vine",
+    "cost": 160,
+    "hp": 200,
+    "cooldown": 8,
+    "type": "frost",
+    "damage": 45,
+    "rate": 0.9,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      130,
+      220,
+      70
+    ],
+    "rarity": "Rare",
+    "ability": "Poison-like damage over time."
+  },
+  "moon": {
+    "name": "Moon Lily",
+    "cost": 180,
+    "hp": 180,
+    "cooldown": 10,
+    "type": "producer",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 4.5,
+    "sun_amount": 45,
+    "color": [
+      170,
+      150,
+      245
+    ],
+    "rarity": "Rare",
+    "ability": "Night-energy Sun production."
+  },
+  "hammer": {
+    "name": "Root Hammer",
+    "cost": 200,
+    "hp": 420,
+    "cooldown": 12,
+    "type": "trap",
+    "damage": 180,
+    "rate": 0.8,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      155,
+      105,
+      65
+    ],
+    "rarity": "Rare",
+    "ability": "Smashes enemies in its lane."
+  },
+  "prism": {
+    "name": "Prism Rose",
+    "cost": 325,
+    "hp": 230,
+    "cooldown": 18,
+    "type": "shooter",
+    "damage": 220,
+    "rate": 2.4,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      245,
+      115,
+      210
+    ],
+    "rarity": "Legendary",
+    "ability": "Powerful focused beam."
+  },
+  "shield": {
+    "name": "Guardian Leaf",
+    "cost": 150,
+    "hp": 1000,
+    "cooldown": 15,
+    "type": "wall",
+    "damage": 0,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      70,
+      190,
+      120
+    ],
+    "rarity": "Rare",
+    "ability": "Extremely durable shield."
+  },
+  "nova": {
+    "name": "Nova Seed",
+    "cost": 350,
+    "hp": 200,
+    "cooldown": 25,
+    "type": "bomb",
+    "damage": 950,
+    "rate": 1,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      255,
+      80,
+      180
+    ],
+    "rarity": "Legendary",
+    "ability": "Devastating starburst."
+  },
+  "spark": {
+    "name": "Spark Mint",
+    "cost": 120,
+    "hp": 185,
+    "cooldown": 9,
+    "type": "double",
+    "damage": 35,
+    "rate": 0.6,
+    "sun_rate": 0,
+    "sun_amount": 25,
+    "color": [
+      120,
+      240,
+      255
+    ],
+    "rarity": "Common",
+    "ability": "Fast electric twin shots."
+  }
+}

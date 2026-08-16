@@ -1,0 +1,182 @@
+{
+  "walker": {
+    "name": "Grub Walker",
+    "hp": 160,
+    "speed": 34,
+    "damage": 18,
+    "color": [
+      105,
+      150,
+      105
+    ],
+    "kind": "normal"
+  },
+  "runner": {
+    "name": "Dash Ghoul",
+    "hp": 110,
+    "speed": 72,
+    "damage": 14,
+    "color": [
+      210,
+      125,
+      95
+    ],
+    "kind": "runner"
+  },
+  "tank": {
+    "name": "Stone Brute",
+    "hp": 520,
+    "speed": 19,
+    "damage": 35,
+    "color": [
+      105,
+      105,
+      120
+    ],
+    "kind": "tank"
+  },
+  "shield": {
+    "name": "Buckler Fiend",
+    "hp": 300,
+    "speed": 26,
+    "damage": 24,
+    "color": [
+      80,
+      120,
+      165
+    ],
+    "kind": "shield"
+  },
+  "jumper": {
+    "name": "Spring Ghoul",
+    "hp": 180,
+    "speed": 58,
+    "damage": 18,
+    "color": [
+      175,
+      95,
+      180
+    ],
+    "kind": "jumper"
+  },
+  "swarm": {
+    "name": "Tiny Horde",
+    "hp": 75,
+    "speed": 50,
+    "damage": 10,
+    "color": [
+      145,
+      180,
+      80
+    ],
+    "kind": "swarm"
+  },
+  "healer": {
+    "name": "Mender",
+    "hp": 220,
+    "speed": 24,
+    "damage": 10,
+    "color": [
+      90,
+      205,
+      145
+    ],
+    "kind": "healer"
+  },
+  "bomber": {
+    "name": "Boomer",
+    "hp": 180,
+    "speed": 35,
+    "damage": 70,
+    "color": [
+      230,
+      105,
+      60
+    ],
+    "kind": "bomber"
+  },
+  "stealth": {
+    "name": "Shade",
+    "hp": 150,
+    "speed": 48,
+    "damage": 22,
+    "color": [
+      90,
+      90,
+      115
+    ],
+    "kind": "stealth"
+  },
+  "splitter": {
+    "name": "Splitjaw",
+    "hp": 300,
+    "speed": 30,
+    "damage": 25,
+    "color": [
+      180,
+      125,
+      70
+    ],
+    "kind": "splitter"
+  },
+  "flying": {
+    "name": "Winged Wretch",
+    "hp": 140,
+    "speed": 65,
+    "damage": 18,
+    "color": [
+      120,
+      185,
+      220
+    ],
+    "kind": "flying"
+  },
+  "armored": {
+    "name": "Iron Fiend",
+    "hp": 450,
+    "speed": 22,
+    "damage": 32,
+    "color": [
+      125,
+      135,
+      145
+    ],
+    "kind": "armored"
+  },
+  "summoner": {
+    "name": "Hive Caller",
+    "hp": 360,
+    "speed": 21,
+    "damage": 15,
+    "color": [
+      160,
+      90,
+      180
+    ],
+    "kind": "summoner"
+  },
+  "giant": {
+    "name": "Gargant",
+    "hp": 900,
+    "speed": 14,
+    "damage": 55,
+    "color": [
+      115,
+      95,
+      80
+    ],
+    "kind": "giant"
+  },
+  "boss": {
+    "name": "THE OVERGROWN",
+    "hp": 3000,
+    "speed": 10,
+    "damage": 90,
+    "color": [
+      200,
+      75,
+      75
+    ],
+    "kind": "boss"
+  }
+}

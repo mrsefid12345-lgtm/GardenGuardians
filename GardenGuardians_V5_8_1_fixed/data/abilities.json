@@ -1,0 +1,57 @@
+[
+  [
+    "solar",
+    "SOLAR OVERDRIVE",
+    "Plants produce 35% more Sun."
+  ],
+  [
+    "frost",
+    "FROZEN WORLD",
+    "All enemies move 22% slower."
+  ],
+  [
+    "thorns",
+    "THORN SKIN",
+    "Plants deal 15% more damage."
+  ],
+  [
+    "harvest",
+    "GOLDEN HARVEST",
+    "Every wave grants bonus Sun."
+  ],
+  [
+    "rapid",
+    "RAPID GROWTH",
+    "Plant cooldowns are 18% shorter."
+  ],
+  [
+    "tractor",
+    "EXTRA TRACTOR",
+    "Restore one used tractor."
+  ],
+  [
+    "drown",
+    "FLOOD SURGE",
+    "Instantly soaks every zombie on the field, dealing damage and slowing them for a few seconds."
+  ],
+  [
+    "kaboom",
+    "KABOOM",
+    "Detonates every zombie on the field for heavy instant damage."
+  ],
+  [
+    "magnet",
+    "SUN MAGNET",
+    "Instantly collects every Sun currently on the field, plus a bonus."
+  ],
+  [
+    "hardroots",
+    "HARDENED ROOTS",
+    "All your current plants instantly gain bonus HP."
+  ],
+  [
+    "bloomrush",
+    "BLOOM RUSH",
+    "Every card's cooldown is instantly cleared."
+  ]
+]

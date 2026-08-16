@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Garden Guardians
+Comment=PvZ-inspired Endless Tower Defense
+Exec=bash -c "cd '%k/..' && python3 main.py"
+Icon=icon.png
+Terminal=false
+Categories=Game;
